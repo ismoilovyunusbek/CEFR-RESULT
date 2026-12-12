@@ -458,7 +458,7 @@ SHAPE_COLORS = {
     'Z': (255, 55, 85)     # Red
 }
 
-# Tetromino shakllari (matritsa ko'rinishida)
+ Tetromino shakllari (matritsa ko'rinishida)
 SHAPES = {
     'I': [[0, 0, 0, 0],
           [1, 1, 1, 1],
